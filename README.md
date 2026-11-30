@@ -22,10 +22,12 @@ cd Smart-Study-Note-Summarizer
 pip install -r requirements.txt
 ```
 
-### 3. Set your Gemini API Key
+### 3. Run the tool
 ```bash
-export GEMINI_API_KEY="your_api_key_here"
+python summarizer.py
 ```
+*(Note: On the first run, the tool will automatically ask for your Gemini API Key and save it locally.)*
+
 
 ### 4. Run the tool
 ```bash
